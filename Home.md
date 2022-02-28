@@ -27,3 +27,15 @@ _[Faire un schéma]_
 
 ## Conception
 J'ai commencé par suivre ce tutorial qui ce rapprochait de ce que je désirais faire : https://randomnerdtutorials.com/esp32-websocket-server-arduino/
+
+### Protocole de communication
+Le tutoriel de l'étape précédente ouvre serveur WebSocket avec une syntaxe de communication simple.
+J'ai remplacé celle-ci par la suivante :
+- A l'initiative du client (l'application) :
+  - `LUM STATE` : Demande au système si  l'éclairage est allumé ou non.
+  - `ALW STATE` : Demande au système si il est en mode "toujours allumé" ou non.
+  - `[PROTOCOL] [ADDRESS] [COMMAND]` : Demande au système d'envoyer la commande [COMMAND] via InfraRouge à l'adresse [ADDRESS], en utilisant le protocole [PROTOCOL].
+- A l'initiative du serveur (le système) :
+  - `LUM [0|1]` : Informe si l'éclairage est allumé ou non.
+  - `ALW [0|1]` : Informe si le système est en mode "toujours allumé" ou non.
+  - `[PROTOCOL] [ADDRESS] [COMMAND]` : Informe que le système a détecté la commande [COMMAND] via InfraRouge de l'adresse [ADDRESS], dans le protocole [PROTOCOL].
