@@ -10,7 +10,7 @@ La première version du module permet une connection via Bluetooth avec une port
 - Simplifier la connection avec un QRCode généré automatiquement.
 
 ## Hardware
-- Un [ESP-32](https://www.amazon.fr/gp/product/B097BQT142/) : Ce microcontrôleurs intègre une puce Wifi et peu être programmé via l'IDE Arduino.
+- Un [ESP-32](https://www.amazon.fr/gp/product/B097BQT142/) : Ce microcontrôleurs intègre une puce Wifi et peu être programmé via l'IDE Arduino (Langage de développement : C).
 - Un [écran E-Paper de 1.54 pouces](https://www.amazon.fr/gp/product/B07Q6V93HQ/) (format carré) : Le fabriquant fournis [une librairie](https://github.com/waveshare/e-Paper) Arduino pour simplifier l'utilisation de l'écran.
 - Un [capteur PIR (HC-SR501)](https://www.amazon.fr/gp/product/B08B3L19QF/) : Le même que la version 1, simple à utiliser et pas cher.
 - Deux transformateurs :
