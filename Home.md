@@ -26,6 +26,7 @@ La première version du module permet une connection via Bluetooth avec une port
 _[Faire un schéma]_
 
 ## Conception
+### Ouverture du serveur & manipulation de l'éclairage (via interface WEB)
 J'ai commencé par suivre ce tutorial qui ce rapprochait de ce que je désirais faire : https://randomnerdtutorials.com/esp32-websocket-server-arduino/
 
 ### Protocole de communication
@@ -39,3 +40,9 @@ J'ai remplacé celle-ci par la suivante :
   - `LUM STATE` : Demande au système si  l'éclairage est allumé ou non.
   - `ALW STATE` : Demande au système si il est en mode "toujours allumé" ou non.
   - `[PROTOCOL] [ADDRESS] [COMMAND]` : Demande au système d'envoyer la commande [COMMAND] via InfraRouge à l'adresse [ADDRESS], en utilisant le protocole [PROTOCOL].
+
+### Lecture de l'état du capteur PIR
+...
+
+### Génération / Affichage du QRCode
+...
